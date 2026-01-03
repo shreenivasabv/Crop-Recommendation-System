@@ -1,0 +1,8 @@
+
+Crop Recommendation Report
+
+Recommended Crop : apple
+
+Generated on : 2026-01-03 10:08:31
+
+Thank you for using the Crop Recommendation System.

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Recommendation Result</title>
+
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/result.css">
+</head>
+
+<body>
+
+  <div class="result-container">
+
+    <!-- LEFT -->
+    <div class="result-left">
+      <h1>🌾 Predicted Crop Using  ML</h1>
+
+      <div class="main-card">
+        <h2>{{ crop }}</h2>
+
+        <img 
+          src="/static/images/{{ crop }}.jpg" 
+          alt="{{ crop }}" 
+          class="crop-image"
+        >
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="result-right">
+      <div class="side-card">
+
+        <h3>Recommended crops</h3>
+
+        <ul class="crop-list">
+          {% for c in top_crops %}
+            {% if c != crop %}
+              <li>{{ c }}</li>
+            {% endif %}
+          {% endfor %}
+        </ul>
+
+        <a href="/download_report?crop={{ crop }}" class="btn primary">
+          ⬇ Download Report
+        </a>
+
+        <a href="/" class="btn secondary">
+← Go Back
+  </a>
+
+  <div class="tips-box">
+    <h4>🌱 Growing tips (sample)</h4>
+
+    <ul>
+      <li>Use good quality seeds</li>
+      <li>Maintain proper soil moisture</li>
+      <li>Remove weeds regularly</li>
+      <li>Apply fertilizer in correct amount</li>
+    </ul>
+  </div>
+
+</div>

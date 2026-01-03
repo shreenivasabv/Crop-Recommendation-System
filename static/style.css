@@ -1,0 +1,278 @@
+/* ---------- GLOBAL ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: url("/static/Images/bg.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+h1, h2, h3 {
+  margin: 0 0 15px;
+}
+
+a {
+  color: #2f8f46;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+/* ---------- CONTAINER BOX ---------- */
+
+.container {
+  width: 430px;
+  margin: 40px auto;
+  padding: 25px;
+  background:#FDF5E6;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+
+/* ---------- FORMS ---------- */
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #2f8f46;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #237238;
+}
+
+
+/* ---------- GRID FOR MAIN FORM ---------- */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+
+/* ---------- RESULT PAGE LAYOUT ---------- */
+
+.layout {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+}
+
+.left {
+  flex: 2;
+  text-align: center;
+}
+
+.right {
+  flex: 1;
+}
+
+
+/* ---------- CROP IMAGE ---------- */
+
+.crop-image {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
+
+
+
+
+
+/* ---------- MESSAGE BOX ---------- */
+
+.result {
+  margin-top: 15px;
+  padding: 12px;
+  background: #e8ffee;
+  border-left: 4px solid #2f8f46;
+  border-radius: 6px;
+}
+
+
+/* ---------- CHATBOT ---------- */
+
+.chatbox {
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.1);
+}
+
+.messages {
+  height: 260px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.chatbox input {
+  width: 100%;
+}
+
+.chatbox button {
+  width: 100%;
+}
+
+
+/* ---------- SPECIAL BUTTON ---------- */
+
+.back-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #2f8f46;
+  color: #fff;
+}
+
+.back-btn:hover {
+  background: #237238;
+}
+
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+
+@media (max-width: 850px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .container {
+    width: 94%;
+  }
+}
+
+
+
+.login-img {
+  width: 120px;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+}
+/* Background ONLY for login page */
+body.login-page {
+  background: url("/static/Images/login_bg.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+
+/* MAIN RESULT LAYOUT */
+.result-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* LEFT SIDE */
+.result-left h1 {
+  margin-bottom: 15px;
+}
+
+.main-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.crop-image {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  margin-top: 12px;
+}
+
+/* RIGHT SIDE */
+.result-right .side-card {
+  background: #f9fff3;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.side-card h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* LIST */
+.crop-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 25px;
+}
+
+.crop-list li {
+  background: #e9f7dc;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+/* BUTTONS */
+.btn {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.btn.primary {
+  background: #2f9e44;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #248437;
+}
+
+.btn.secondary {
+  background: #dff3ff;
+  color: #0b5fa5;
+}
+
+.btn.secondary:hover {
+  background: #cbe8ff;
+}
